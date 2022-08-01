@@ -11,7 +11,7 @@ Most of the profilers use the original ASGCT, this page collects these profilers
 (https://github.com/GoogleCloudPlatform/cloud-profiler-java)
 
 ## JProfiler
-(https://www.ej-technologies.com/products/jprofiler/)
+(https://www.ej-technologies.com/products/jprofiler/overview.html)
 
 What they see positive about the new JEP
 - Improved stability and more tests by being an official API
