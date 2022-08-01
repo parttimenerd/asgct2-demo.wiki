@@ -12,3 +12,14 @@ Most of the profilers use the original ASGCT, this page collects these profilers
 
 ## JProfiler
 (https://www.ej-technologies.com/products/jprofiler/)
+
+What they see positive about the new JEP
+- Improved stability and more tests by being an official API
+- Native frames are included in ASGCT2 result which is helpful as they are shown by the profiler
+  - especially native frames in between Java frames in the call stack
+ 
+ 
+Not part of the JEP but still areas of improvement:
+- problems with aborted stack traces especially on aarch64
+- UNKNOWN_JAVA error code is not really specific
+- Add information on VirtualThreads
